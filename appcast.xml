@@ -3,6 +3,14 @@
     <channel>
         <title>ONE TODO</title>
         <item>
+            <title>0.4.0</title>
+            <pubDate>Mon, 21 Dec 2026 19:39:32 +0100</pubDate>
+            <sparkle:version>202612211938</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Onecommulhouse/one-todo-releases/releases/download/v0.4.0/ONETODO-0.4.0.zip" length="2071456" type="application/octet-stream" sparkle:edSignature="6M3XcK2oxVFv/ngSt0ShcgwKvrUtdKjMpRGvMuXSOVI7wAPQzCrUuG6ifl7V4rKm/mm7QhUOxp2j6ELF24ZsCQ=="/>
+        </item>
+        <item>
             <title>0.3.2</title>
             <pubDate>Mon, 21 Dec 2026 15:53:48 +0100</pubDate>
             <sparkle:version>202612211552</sparkle:version>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/Onecommulhouse/one-todo-releases/releases/download/v0.3.1/ONETODO-0.3.1.zip" length="2013406" type="application/octet-stream" sparkle:edSignature="y2+Qc6SX7ah7csomrd/szucwuUUlykhxmJEpA0EjwIiy+Ev0rLVlzCw37Ko54Xdb8yph34dGUu5WKAAieMVBAQ=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Mon, 21 Dec 2026 13:16:47 +0100</pubDate>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/Onecommulhouse/one-todo-releases/releases/download/v0.3.0/ONETODO-0.3.0.zip" length="1797038" type="application/octet-stream" sparkle:edSignature="iW1lhdqMsv8tYtSHgDhMnDwUaiynRVjTMbf0YXIkUpmlpkS8gxpjR009taLr3L4bl+oxh+r9bGlbJKJOQdffCQ=="/>
         </item>
     </channel>
 </rss>
